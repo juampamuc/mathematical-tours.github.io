@@ -60,9 +60,9 @@ Let $p=(p_1,\ldots,p_K)\in\RR_+^K$ be the symbol probability vector, with $\sum_
 %
 In practice, one often estimates $p_k$ from the relative frequency of $\Symb_k$ in the data. The decoder must also know the resulting code, either from a shared model or from a transmitted description.
 
-\begin{figure}[tbp]
+\begin{figure}[!htbp]
 \centering
-\includegraphics[width=\linewidth,height=.62\textheight,keepaspectratio]{chapter-shannon-coding-theory/the-concave-function-underlying-entropy/proposed.pdf}
+\includegraphics[width=.52\linewidth]{chapter-shannon-coding-theory/the-concave-function-underlying-entropy/proposed.pdf}
 \caption{The concave function $h(u)=-u\log_2u$ underlying entropy.}
 \label{fig-audit-shannon-coding--the-concave-function-underlying-entropy}
 \end{figure}
@@ -77,7 +77,7 @@ For $h(u)=-u\log_2u$ and $u>0$, one has $h'(u)=-(\ln u+1)/\ln2$ and $h''(u)=-1/(
 
 For a probability density $f$ with respect to a reference measure $\d x$, such as Lebesgue measure on $\RR^d$, differential entropy is defined by $H(f)\eqdef-\int f(x)\log_2(f(x))\,\d x$, whenever this integral is defined. Unlike discrete entropy, it can be negative and depends on the reference measure.
 
-\begin{figure}[tbp]
+\begin{figure}[!htbp]
 \centering
 \includegraphics[width=\linewidth,height=.62\textheight,keepaspectratio]{chapter-shannon-coding-theory/histo-entropy/proposed.pdf}
 \caption{Three examples of probability distributions with corresponding entropies in bits.}
@@ -163,11 +163,8 @@ Kraft's inequality characterizes the possible codeword lengths of a prefix code 
 	
 	\begin{figure}[tbp]
 \centering
-{\small\sffamily\color{BookMuted}Panel 1\par}\smallskip
-\BookDrawing{chapter-shannon-coding-theory/kraft-trees/original/coding-kraft-necessity.pdf}
-\par\medskip
-{\small\sffamily\color{BookMuted}Panel 2\par}\smallskip
-\BookDrawing{chapter-shannon-coding-theory/kraft-trees/original/coding-kraft-sufficiency.pdf}
+\BookPanel{.49}{1}{chapter-shannon-coding-theory/kraft-trees/original/coding-kraft-necessity.pdf}\hfill
+\BookPanel{.49}{2}{chapter-shannon-coding-theory/kraft-trees/original/coding-kraft-sufficiency.pdf}
 \caption{Panel 1: full binary tree obtained by completing the tree associated with the code $(c_1=0, c_2=10, c_3=110, c_4=111)$.
 	Panel 2: subtrees with the prescribed codeword lengths packed from left to right.}
 \label{fig-kraft-trees}
@@ -257,15 +254,22 @@ The same entropy bound has a finite-text counterpart. Fix a text $x_1\cdots x_N$
  B_s=(x_{(s-1)r+1},\ldots,x_{sr})\in\mathcal A^r,
  \qquad s=1,\ldots,m.
 }
-Define the empirical symbol and block distributions by counting occurrences:
-\begin{align}
+\par\noindent\begin{minipage}{\linewidth}
+For $a\in\mathcal A$ and $w\in\mathcal A^r$, define the empirical symbol and block distributions by counting occurrences:
+\par\noindent
+\begin{minipage}{.48\linewidth}
+\begin{equation}
  \label{eq-empirical-symbol-distribution}
- \hat p(a)&=\frac1N\sum_{i=1}^N\mathbf1_{\{x_i=a\}},
- &&a\in\mathcal A,\\
+ \hat p(a)=\frac1N\sum_{i=1}^N\mathbf1_{\{x_i=a\}},
+\end{equation}
+\end{minipage}\hfill
+\begin{minipage}{.48\linewidth}
+\begin{equation}
  \label{eq-empirical-block-distribution}
- \hat P(w)&=\frac1m\sum_{s=1}^m\mathbf1_{\{B_s=w\}},
- &&w\in\mathcal A^r.
-\end{align}
+ \hat P(w)=\frac1m\sum_{s=1}^m\mathbf1_{\{B_s=w\}}.
+\end{equation}
+\end{minipage}\par\noindent
+\end{minipage}\par\noindent
 These distributions describe the fixed text; no assumption on how it was generated is needed.
 
 For each position $t\in\{1,\ldots,r\}$ within a block, let
@@ -292,11 +296,11 @@ Consider the product of the position marginals,
  \qquad Q(w)=\prod_{t=1}^r\hat q_t(w_t).
 }
 If $\hat P(w)>0$, then $\hat q_t(w_t)>0$ for every $t$, so $Q(w)>0$. Relative entropy is therefore finite. Expanding $\log_2 Q(w)$ and summing over each coordinate gives
-\begin{align*}
+\eq{
  0\leq\mathrm{KL}(\hat P\mid Q)
- &=\sum_{w:\hat P(w)>0}\hat P(w)\log_2\frac{\hat P(w)}{Q(w)}\\
- &=-H(\hat P)+\sum_{t=1}^rH(\hat q_t).
-\end{align*}
+ =\sum_{w:\hat P(w)>0}\hat P(w)\log_2\frac{\hat P(w)}{Q(w)}
+ =-H(\hat P)+\sum_{t=1}^rH(\hat q_t).
+}
 This proves the first inequality. For the second, concavity of entropy and the counting identity~\eqref{eq-empirical-average-marginal} yield
 \eq{
  \frac1r\sum_{t=1}^rH(\hat q_t)

@@ -10,7 +10,7 @@
   "broken_links": [],
   "errors": [],
   "pdf_sha256": {
-    "FundationsDataScience.pdf": "d0a4a8cf3a502c1b8f617f373f5c39707784d36397895ef190d52f291f646eb7",
+    "FundationsDataScience.pdf": "57a398cd8e548d9a54934593d551692b258d07f1387d077a653922b064ee3b02",
     "approximation.pdf": "5d7fc9a4aba78ffe70cc72c66b3a24485c6141388fb9a02583abad50524da043",
     "compressed-sensing.pdf": "3cf6bdb4b1bc4aad20a77dffe15ba1a6dc0485df9547c46131dac60d261be644",
     "compression.pdf": "6def8c52841f078c00ddafaf4394ee865b53193a061e659a9796173ab86541b2",
@@ -24,7 +24,7 @@
     "optim-ml-smooth.pdf": "9da33f8cc6a7c1e4cd2172341ca800a5126de030905743f2cb3c289a2575af3a",
     "optim-nonsmooth.pdf": "6668aa2916494e7d6e307aa137b99338f9072f5a75298dcf142248ff5e310faa",
     "perceptrons.pdf": "2383c3136e312de88005f60ea5cd21374e40ab3f30fd1cd63944a8c1bb11fa08",
-    "shannon-coding.pdf": "c70e5c8436a4ef88b99789ffa7a073645261596999c989cbce984d8a23b6b1a1",
+    "shannon-coding.pdf": "5ac4f05b05c4cb729e50f9bd1d640e2fa6b2b752a71c04444373957da067db66",
     "shannon.pdf": "3c60bed6ba11f8c64de97b23016710350afac1c14e293cae38b7f71383ea38d0",
     "sparse-regularization.pdf": "cbf39c61c2ff3959173ab7f74a18de6f21f32116ec2e949804b63b0a7eb4b0e3",
     "sparse-theory.pdf": "8a8eed275e7645319cdaaae7d727173fd5ee66db64e647f585c3d66830bd7dbd",
@@ -64,5 +64,6 @@
     "errors": []
   },
   "validation_date": "2026-09-09",
-  "execution": "Static site with explicitly computed parameter grids."
+  "execution": "Static site with explicitly computed parameter grids.",
+  "pdf_refresh_date": "2026-11-29"
 }

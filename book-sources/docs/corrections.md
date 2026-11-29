@@ -70,3 +70,21 @@ Validation: the full-book PDF, interactive homepage, all 19 chapter PDFs, all 19
   refreshed PDF downloads and the credited cover in the interactive edition.
 - Added credited painting banners to the interactive chapter pages, including
   navigation between chapters, and refreshed the website's book thumbnail.
+
+## 29 November 2026: compact Shannon coding chapter
+
+- Reduced Figure 3.2 to 52% of the text width and made the three histograms in
+  Figure 3.3 wider and shallower, preserving their probability scales and entropy
+  values. Display the point-mass entropy as zero rather than floating-point `-0`.
+- Placed the two Kraft-inequality trees in Figure 3.5 side by side with their
+  panel labels.
+- Put the empirical symbol and block distributions on one line, preserving
+  equation numbers (3.4) and (3.5), and kept their introductory sentence with
+  the display. Put the relative-entropy expansion on one line as requested.
+- Rebuilt the standalone chapter (7 pages, down from 9) and complete book
+  (276 pages, down from 277); refreshed both website download locations and
+  the page counts on the book presentation page.
+
+Validation: both PDFs compile with zero diagnostics. Inspected the changed
+figures and equations in both editions. Figure and equation numbers and named
+reference anchors are unchanged; all 151 chapter-to-book links still resolve.

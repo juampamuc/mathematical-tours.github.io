@@ -8,7 +8,7 @@ permalink: /book/
 title: "Mathematical Foundations of Data Sciences"
 description: "Read Gabriel Peyré’s book in PDF or as an interactive edition. Explore signal processing, inverse problems, optimization, and machine learning across 19 chapters."
 book_pdf: /book-sources/FundationsDataScience.pdf
-book_pages: 277
+book_pages: 276
 book_pdf_mb: 17.2
 groups:
   - id: signals
@@ -38,7 +38,7 @@ chapters:
     title: "Shannon Coding Theory"
     summary: "Entropy, prefix codes, Huffman coding, and block coding."
     group: signals
-    pages: 9
+    pages: 7
   - number: 4
     slug: wavelets
     title: "Wavelets"

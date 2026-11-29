@@ -26,7 +26,7 @@
   "data_sources": [],
   "checks": {
     "entropies_bits": [
-      -0.0,
+      0.0,
       2.0,
       1.6219011889093373
     ],
